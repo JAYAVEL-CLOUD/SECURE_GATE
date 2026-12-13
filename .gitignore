@@ -1,0 +1,15 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+
+# SQLite database files
+database/*.sqlite
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
